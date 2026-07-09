@@ -1,0 +1,5 @@
+1. Create ecr cluster
+2. Uplaod our code and connect our ecr and build,tag,push our code to ecr repo
+3. create task defination for port 80 and sercity group allow 80
+4. Create service and load balancer in same vpc and  public subnet and creating target group
+5. create service check dns name in browser get output
